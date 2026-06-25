@@ -1,9 +1,5 @@
 ﻿using System.Collections;
-using Unity.VisualScripting.Antlr3.Runtime.Misc;
-using UnityEditor.Compilation;
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
-using UnityEngine.Experimental.GlobalIllumination;
 using UnityEngine.InputSystem;
 
 
@@ -139,7 +135,6 @@ public class PlayerController : MonoBehaviour,IDamageable
     {
         if (isDashing)
         {
-            Debug.Log("dash");
             return;
         }
         if (ctx.performed && Pyr_isGround() && !in_Lock_time())

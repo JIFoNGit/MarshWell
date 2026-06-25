@@ -129,7 +129,7 @@ public class PlayerController : MonoBehaviour,IDamageable
         Pyr_Move();
         Pyr_animator.SetFloat("Down", PlayerRigi.velocity.y);
         Pyr_animator.SetBool("isGround", Pyr_isGround());
-
+        
 
     }
 

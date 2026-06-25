@@ -139,6 +139,7 @@ public class PlayerController : MonoBehaviour,IDamageable
     {
         if (isDashing)
         {
+            Debug.Log("dash");
             return;
         }
         if (ctx.performed && Pyr_isGround() && !in_Lock_time())

@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cef9263202872584ea968412da7ad9b4, type: 3}
+  m_Name: B_Crystal_M
+  m_EditorClassIdentifier: 
+  Item_Name: Middle Black Crystal
+  Image: {fileID: 7818715567382017500, guid: b2d8008cfd22e85458d76eb9d00082e7, type: 3}
+  prefab: {fileID: 2242061148499639824, guid: bd41dc392cf5fe34c8e7e55494c75e52, type: 3}

@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cef9263202872584ea968412da7ad9b4, type: 3}
+  m_Name: B_Crystal_S
+  m_EditorClassIdentifier: 
+  Item_Name: Small Black Crystal
+  Image: {fileID: -2459381045881048956, guid: ff648e5a6af38fd45ad327a5d6703282, type: 3}
+  prefab: {fileID: 7398650727936490369, guid: b6e935825fc74374aa0c95c217ff6323, type: 3}

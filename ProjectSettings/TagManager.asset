@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - Player
+  - Ground
+  - Enemy
+  - HitBox
+  - Wall
+  - Item
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: 1
+    uniqueID: 1058252767
+    locked: 0
+  - name: 2
+    uniqueID: 2269327229
+    locked: 0
+  - name: 3
+    uniqueID: 1282547085
+    locked: 0
+  - name: 4
+    uniqueID: 2431686319
+    locked: 0
+  - name: 5
+    uniqueID: 2420846489
+    locked: 0
+  - name: 6
+    uniqueID: 3924668631
+    locked: 0
+  - name: Enemy_SLyr
+    uniqueID: 728412757
+    locked: 0
+  - name: Player_SLyr
+    uniqueID: 1900645459
+    locked: 0
+  - name: QTE
+    uniqueID: 2613927341
+    locked: 0
